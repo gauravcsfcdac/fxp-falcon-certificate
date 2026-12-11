@@ -1,0 +1,9 @@
+Ubuntu clang version 18.1.3 (1ubuntu1)
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+aaa9462caf9283d19021332b45193c574ae8aa19fa6a21847bdb1d32db8cd78f  build/capped/falcon.c
+c1753569474a8011668006a3b509a624afa354991ea5bd8a420a813db52f6339  build/capped/sign_ref_ntru_root.c
+4ebaa3318fc03fc35e9d47d3b5c12b18f19c7306419f2863d59cdd966f0caf89  build/capped/sign_spectral.c
+31812cce4ff11bf00407adc64bf6485bb593d999e02090f85059c64329810977  build/capped/vrfy_target.c
+231478e8a71c50c2cd29627a06b07035de4ce54f03c420627a22f00ca6f32041  build/width-stages/fft_projected.c
+a327aa86a9ff47c5b7bf64ad5c366f1eabd72d077d099eecc94f73762b36776f  build/width-stages/fpr_defined.c
+6fc8c2cf2bb453d0c188e2a5874902e0b1e2884cb5fb4a7e2316e326f30881ba  c/refreshed_sign.h

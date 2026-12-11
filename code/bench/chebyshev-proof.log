@@ -1,0 +1,3 @@
+Degree-12 quantized Chebyshev polynomial sup error <= 1.266947853e-18
+Bernstein enclosure used 1 subintervals.
+Including Horner and scaling floors, this is within the prior Q56 kernel budget.

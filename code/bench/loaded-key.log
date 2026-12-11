@@ -1,0 +1,8 @@
+request_validation_ticks: median 1346112, p95 1909400 TSC ticks.
+loaded_ticks: median 555630, p95 965202 TSC ticks.
+Load latency on four keys: [845657, 779454, 1082417, 987723] TSC ticks.
+Loaded/per-request median paired ratio: 0.4314.
+digest_ticks: isolated median 304858 TSC ticks.
+width_preflight_ticks: isolated median 362405 TSC ticks.
+All 1536 matched signature pairs were identical and verified.
+All four copies rejected writes and remained valid after caller-buffer mutation.

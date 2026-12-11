@@ -1,0 +1,8 @@
+At most 313594649253062377473 programmed inputs including signing attempts and final verification.
+Order 544 ROM loss <= 0.358198678 bits before the nonce/cap reserve.
+Uncapped refreshed-nonce lattice game <= 2^-127.6 at a 2^-128 short-relation premise.
+Joint nonce/signature walker transfer loss <= 0.164774907 bits.
+Conditional composed bound <= 2^-125.4 plus signing RNG advantages for the source model that matches the refreshed-nonce game.
+If p >= 7/8 and the ordinary-key short-relation bound is 2^-128, the lattice bound is <= 2^-127.4.
+With those premises the refreshed signer bound is <= 2^-125.2 plus signing RNG advantages.
+Applies to certified-refreshed. The fixed-nonce certified build has a different budget.

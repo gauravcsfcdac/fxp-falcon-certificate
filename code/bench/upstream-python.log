@@ -1,0 +1,115 @@
+python3 -m pytest tests/
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: <workspace>/upstream/fxp-falcon-py
+configfile: pyproject.toml
+collected 59 items
+
+tests/test_constants_precision.py ...                                    [  5%]
+tests/test_fxtypes.py .........................................          [ 74%]
+tests/test_keygen_bounds.py ..                                           [ 77%]
+tests/test_m_budgets_derivation.py .                                     [ 79%]
+tests/test_modulus.py ...                                                [ 84%]
+tests/test_nr_fxp.py ........                                            [ 98%]
+tests/test_samplerz_fxp.py .                                             [100%]
+
+=============================== warnings summary ===============================
+fxp/samplerz_fxp.py:134
+  <workspace>/upstream/fxp-falcon-py/fxp/samplerz_fxp.py:134: BeartypeDecorHintPep585DeprecationWarning: Function samplerz_fxp.basesampler() parameter "randombytes" PEP 484 type hint typing.Callable[[int], bytes] deprecated by PEP 585. This hint may be removed at some unspecified future date. CPython "typing" devs whose spaghetti code you depend on originally intended to schedule this hint for removal after releasing Python 3.14 on October 7th, 2025. You may have noticed that 2025 was a billion years ago. Nothing happened. Nothing got removed or even scheduled for removal. How lucky does your CI feel today? If the answer is anything except "Super-lucky, thanks for asking", either:
+  * Import this hint from "beartype.typing" rather than "typing".
+  * Globally silence this warning by adding to your top-level "{muh_package}.__init__" submodule:
+  	from beartype.roar import BeartypeDecorHintPep585DeprecationWarning
+  	from warnings import filterwarnings
+  	filterwarnings(action="ignore", category=BeartypeDecorHintPep585DeprecationWarning)
+  
+  See also: https://beartype.readthedocs.io/en/latest/api_roar/#pep-585-deprecations
+    @beartype
+
+fxp/samplerz_fxp.py:179
+  <workspace>/upstream/fxp-falcon-py/fxp/samplerz_fxp.py:179: BeartypeDecorHintPep585DeprecationWarning: Function samplerz_fxp.berexp_fxp() parameter "randombytes" PEP 484 type hint typing.Callable[[int], bytes] deprecated by PEP 585.
+    @beartype
+
+fxp/samplerz_fxp.py:218
+  <workspace>/upstream/fxp-falcon-py/fxp/samplerz_fxp.py:218: BeartypeDecorHintPep585DeprecationWarning: Function samplerz_fxp.samplerz_fxp() parameter "randombytes" PEP 484 type hint typing.Callable[[int], bytes] deprecated by PEP 585.
+    @beartype
+
+fxp/ffsampling_fxp.py:36
+  <workspace>/upstream/fxp-falcon-py/fxp/ffsampling_fxp.py:36: BeartypeDecorHintPep585DeprecationWarning: Function ffsampling_fxp.ffsampling_fxp() parameter "randombytes" PEP 484 type hint typing.Callable[[int], bytes] deprecated by PEP 585.
+    @beartype
+
+fxp/sign_tweak.py:197
+fxp/sign_tweak.py:197
+  <workspace>/upstream/fxp-falcon-py/fxp/sign_tweak.py:197: BeartypeDecorHintPep585DeprecationWarning: Function sign_tweak.sample_preimage() parameter "randombytes" PEP 484 type hint typing.Callable[[int], bytes] deprecated by PEP 585.
+    @beartype
+
+fxp/sign_tweak.py:262
+  <workspace>/upstream/fxp-falcon-py/fxp/sign_tweak.py:262: BeartypeDecorHintPep585DeprecationWarning: Function sign_tweak.sign() parameter "randombytes" PEP 484 type hint typing.Callable[[int], bytes] deprecated by PEP 585.
+    @beartype
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 59 passed, 7 warnings in 1.66s ========================
+python3 tests/check_test_vectors.py
+# fft.json
+  PASS  fft_n8_tiny          err=4.07e-15   tol=1e-12
+  PASS  fft_n8_zero          err=0.00e+00   tol=1e-12
+  PASS  fft_n8_delta         err=0.00e+00   tol=1e-12
+  PASS  fft_n64_seed1        err=5.55e-14   tol=1e-10
+  PASS  fft_n512_seed2       err=2.30e-13   tol=1e-10
+  PASS  fft_n1024_seed3      err=3.82e-13   tol=1e-10
+  PASS  ifft_n8_seed10       err=5.33e-15   tol=1e-10
+  PASS  ifft_n64_seed11      err=1.24e-14   tol=1e-10
+  PASS  ifft_n512_seed12     err=1.15e-14   tol=1e-10
+# ldl.json
+  PASS  gram_n8              err=0.00e+00   tol=1e-08
+  PASS  ldl_fft_n8           err=0.00e+00   tol=1e-10
+  PASS  ffldl_fft_n8         err=0.00e+00   tol=1e-09
+  PASS  gram_n64             err=0.00e+00   tol=1e-08
+  PASS  ldl_fft_n64          err=0.00e+00   tol=1e-10
+  PASS  ffldl_fft_n64        err=0.00e+00   tol=1e-09
+# poly.json
+  PASS  add_n8               err=0.00e+00   tol=1e-12
+  PASS  sub_n8               err=0.00e+00   tol=1e-12
+  PASS  mul_n8               err=2.84e-14   tol=1e-09
+  PASS  adj_n8               err=8.88e-16   tol=1e-10
+  PASS  add_fft_n8           err=0.00e+00   tol=1e-12
+  PASS  sub_fft_n8           err=0.00e+00   tol=1e-12
+  PASS  mul_fft_n8           err=3.55e-15   tol=1e-10
+  PASS  adj_fft_n8           err=0.00e+00   tol=1e-12
+  PASS  split_fft_n8         err=0.00e+00   tol=1e-12
+  PASS  merge_fft_n8         err=8.88e-16   tol=1e-12
+  PASS  div_fft_n8_m1        err=8.13e-20   tol=1e-12
+  PASS  add_n64              err=0.00e+00   tol=1e-12
+  PASS  sub_n64              err=0.00e+00   tol=1e-12
+  PASS  mul_n64              err=1.46e-13   tol=1e-09
+  PASS  adj_n64              err=3.55e-15   tol=1e-10
+  PASS  add_fft_n64          err=0.00e+00   tol=1e-12
+  PASS  sub_fft_n64          err=0.00e+00   tol=1e-12
+  PASS  mul_fft_n64          err=2.27e-13   tol=1e-10
+  PASS  adj_fft_n64          err=0.00e+00   tol=1e-12
+  PASS  split_fft_n64        err=3.55e-15   tol=1e-12
+  PASS  merge_fft_n64        err=7.16e-15   tol=1e-12
+  PASS  div_fft_n64_m1       err=6.13e-19   tol=1e-12
+  PASS  add_n512             err=0.00e+00   tol=1e-12
+  PASS  sub_n512             err=0.00e+00   tol=1e-12
+  PASS  mul_n512             err=6.82e-13   tol=1e-09
+  PASS  adj_n512             err=6.22e-15   tol=1e-10
+  PASS  add_fft_n512         err=0.00e+00   tol=1e-12
+  PASS  sub_fft_n512         err=0.00e+00   tol=1e-12
+  PASS  mul_fft_n512         err=3.75e-12   tol=1e-10
+  PASS  adj_fft_n512         err=0.00e+00   tol=1e-12
+  PASS  split_fft_n512       err=2.84e-14   tol=1e-12
+  PASS  merge_fft_n512       err=2.86e-14   tol=1e-12
+  PASS  div_fft_n512_m1      err=1.73e-18   tol=1e-12
+  PASS  add_n1024            err=0.00e+00   tol=1e-12
+  PASS  sub_n1024            err=0.00e+00   tol=1e-12
+  PASS  mul_n1024            err=1.14e-12   tol=1e-09
+  PASS  adj_n1024            err=7.11e-15   tol=1e-10
+  PASS  add_fft_n1024        err=0.00e+00   tol=1e-12
+  PASS  sub_fft_n1024        err=0.00e+00   tol=1e-12
+  PASS  mul_fft_n1024        err=7.50e-12   tol=1e-10
+  PASS  adj_fft_n1024        err=0.00e+00   tol=1e-12
+  PASS  split_fft_n1024      err=3.18e-14   tol=1e-12
+  PASS  merge_fft_n1024      err=5.68e-14   tol=1e-12
+  PASS  div_fft_n1024_m1     err=3.47e-18   tol=1e-12
+
+All vectors verified.

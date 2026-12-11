@@ -1,0 +1,5 @@
+Running 1 smoke case(s) (1 skipped under --fast)
+================================================================
+  [check_test_vectors            ] ... PASS  ok (0.3s)
+================================================================
+All 1 smoke case(s) passed.

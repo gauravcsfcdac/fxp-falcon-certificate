@@ -1,0 +1,8 @@
+upstream vs projected: first-traversal disagreement: 0
+upstream and projected first accepts: 999998
+expansion-only byte mismatch: 62
+three-way first accepts: 999998
+upstream vs prototype byte mismatch: 136
+projected vs prototype byte mismatch: 128
+prototype mismatch reproduced by expansion only: 35
+non-joint Braga first accepts with prototype initial salt: 0

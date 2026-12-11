@@ -1,0 +1,37 @@
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Full-key normalizer span using only width floor: 1.650541380e-10.
+Padded unary overflow on a fresh uniform target: <= 2.298699253e-06.
+Total ideal padded attempt rejection: <= 5.223840672e-05.
+Cap-16 exhaustion union bound: <= 5.672290722e-50.
+Prequeried/repeated nonce-input stop: < 2^-183 for 2^64 classical hash queries.
+Normalized joint coefficients: center 1.069056000, width 14.234419200.
+Normalized loss evaluates to 0.968154273 bits; certified upper bound 0.969 bits.
+With idealized leaf counts, loss evaluates to 0.974981330 bits; certified upper bound 0.975 bits.
+At a 2^-128 reference event: 127.031 output-only retained bits and 127.025 with counts, before the concrete RNG hybrid advantages.
+order,certified_loss_upper,worst_fixture_width_counterfactual_upper
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+64,2.165,13.662
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+128,1.267,24.533
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+256,0.969,47.777
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+512,1.123,95.014
+The unary bound averages over a fresh target; it does not apply to a fixed target.

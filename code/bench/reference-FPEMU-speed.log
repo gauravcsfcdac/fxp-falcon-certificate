@@ -1,0 +1,10 @@
+time threshold = 0.2000 s
+kg = keygen, ek = expand private key, sd = sign (without expanded key)
+st = sign (with expanded key), vv = verify
+sdc, stc, vvc: like sd, st and vv, but with constant-time hash-to-point
+keygen in milliseconds, other values in microseconds
+
+degree  kg(ms)   ek(us)   sd(us)  sdc(us)   st(us)  stc(us)   vv(us)  vvc(us)
+ 256:     3.77   490.21  1179.06  1184.13   375.20   500.02     4.25     8.75
+ 512:     7.88   943.39  2200.81  3594.84  1308.79  1687.09    20.16    30.00
+1024:    44.64  1620.11  3323.03  3283.63  1695.57  1704.42    24.66    47.22

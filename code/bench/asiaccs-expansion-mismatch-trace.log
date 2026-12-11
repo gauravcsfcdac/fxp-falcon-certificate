@@ -1,0 +1,4 @@
+Instrumented outputs and attempt flags match the full audit on all 62 inputs.
+Traced expansion mismatches: 62.
+First differences: floor 62; proposal offset 0; coin outcome 0; lazy-byte count 0; none during sampler trace 0.
+Largest center difference at first floor crossings: 3.267726892e-09.

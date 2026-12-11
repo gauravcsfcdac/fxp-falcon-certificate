@@ -1,0 +1,7 @@
+4/4 profiles meet the loaded fused allowlist checks.
+All-draw center-walk intermediate envelope: 1.556598e+17 (<2^62).
+Largest pre-stop center energy fraction: 0.320962.
+Width guard domain, scratch layout and saturation checked.
+Reconstruction coefficient envelope evaluates to 2.075403754e-04.
+Fused reconstruction coefficient error < 0.001 before exact integer rounding.
+Schoolbook target, pinned scalar Q64 build, authenticated certified expanded words.

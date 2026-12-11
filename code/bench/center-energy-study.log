@@ -1,0 +1,5 @@
+Observed 10001 complete traversals for 100 keys x 100 requests.
+Maximum center-error energy: 2.153157022e-32, key 39.
+Per-key bound for key 39: 2.163260404e-24.
+That key's bound / observed maximum: 1.00469e+08.
+Enforced ceiling / observed maximum: 3.53118e+08.

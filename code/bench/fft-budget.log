@@ -1,0 +1,11 @@
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Uniform bounds for shifted Gaussian moments E[X^2], E[X^4]: 11.000000, 132.000000
+Order 256, ideal event 2^-128, target loss <= 2 bits.
+Each cap is an assumed bound for total FFT traversals per request.
+cap 1: sampler-only loss bound 0.844519 bits; remaining weighted squared-error budget 8.330048e-26; equal center and width error allowance ~2.413547e-14; center allowance at zero width error ~8.702167e-14
+cap 2: sampler-only loss bound 1.189038 bits; remaining weighted squared-error budget 2.923177e-26; equal center and width error allowance ~1.429748e-14; center allowance at zero width error ~5.155031e-14
+cap 3: sampler-only loss bound 1.533557 bits; remaining weighted squared-error budget 1.120887e-26; equal center and width error allowance ~8.853459e-15; center allowance at zero width error ~3.192160e-14
+cap 4: sampler-only loss bound 1.878076 bits; remaining weighted squared-error budget 2.197425e-27; equal center and width error allowance ~3.920026e-15; center allowance at zero width error ~1.413386e-14
+cap 8: sampler-only loss bound 3.256152 bits, no room in this sufficient budget
+The remaining budget does not certify actual FFT errors or the traversal cap.

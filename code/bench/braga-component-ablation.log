@@ -1,0 +1,5 @@
+mode,compared_first_accepts,different_from_upstream,different_from_baseline
+baseline,10000,1,0
+target,10000,1,2
+cutoff,10000,1,0
+coin,10000,1,0

@@ -1,0 +1,17 @@
+Padded encoding allows 392 unary payload bits after fixed fields.
+A norm-passing coefficient vector can use 393 unary bits.
+Cap 16 needs uniform ideal rejection <= 2^-14 for a 2^-160 union charge.
+Sufficient extra unary-budget rejection bound after norm/range charges: <= 1.1095e-5.
+If uniform ideal rejection <= 5e-05, minimum cap = 16.
+If uniform ideal rejection <= 0.001, minimum cap = 23.
+If uniform ideal rejection <= 0.005, minimum cap = 30.
+If uniform ideal rejection <= 0.01, minimum cap = 34.
+If uniform ideal rejection <= 0.02, minimum cap = 40.
+If uniform ideal rejection <= 0.05, minimum cap = 52.
+Illustrative IID model: at least 49081 zero-rejection trials for a one-sided 95% upper limit of 2^-14.
+The 666-byte uniform ideal rejection premise remains open.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Cap-only matched-game comparison at order 56: loss <= 5.407094 bits at a 2^-128 reference event.
+Conditional on padded implementation alignment and the existing arithmetic certificate.
+No claim about the gap between capped and uncapped padded signing.

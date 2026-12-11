@@ -1,0 +1,3 @@
+1,000,000 GCC and Clang signatures verified and byte-identical.
+100 certified public-seeded keys, 10,000 distinct inputs per key, loaded NTT signer.
+a8388cb669a6d604275fa47423a012040f820e652fbce99fe4a19a349efb4d1b  build/reference-loaded/large-audit/clang.vectors

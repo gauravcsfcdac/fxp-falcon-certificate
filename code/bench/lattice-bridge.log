@@ -1,0 +1,5 @@
+Lattice event 2^-120: exact ffSampling transfer costs at most 0.079926802 bits before implementation transfer.
+Lattice event 2^-128: exact ffSampling transfer costs at most 0.082530968 bits before implementation transfer.
+4 profiles satisfy log normalizer span <= 2.0e-12.
+Order 3072, moment contribution <= 0.040864302 bits.
+Applies with the same nonce, target and compressed acceptance predicate.

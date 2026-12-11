@@ -1,0 +1,4 @@
+512/512 monomial transforms match evaluation at distinct roots of X^512+1.
+Pinned inverse twiddles, Montgomery constants and product ranges checked.
+All stored butterfly outputs are in [0,12288]; no lazy reduction is used.
+Pointwise Montgomery multiplication followed by the inverse gives the schoolbook product.

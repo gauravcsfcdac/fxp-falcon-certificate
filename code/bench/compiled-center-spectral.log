@@ -1,0 +1,35 @@
+key 0, expanded: center 1.66444701e-17, isigma 1.669634e-16, mean weighted squared error 3.45983699e-30
+key 1, expanded: center 1.47267001e-17, isigma 1.67320082e-16, mean weighted squared error 3.77228301e-30
+key 2, expanded: center 1.7885362e-17, isigma 1.64958908e-16, mean weighted squared error 3.90888053e-30
+key 3, expanded: center 1.55029182e-17, isigma 1.7124035e-16, mean weighted squared error 3.58949049e-30
+key 4, expanded: center 1.65094825e-17, isigma 1.53634649e-16, mean weighted squared error 3.44336656e-30
+key 5, expanded: center 1.49536394e-17, isigma 1.74852846e-16, mean weighted squared error 3.75485848e-30
+key 6, expanded: center 1.46670104e-17, isigma 1.59910149e-16, mean weighted squared error 3.88259626e-30
+key 7, expanded: center 1.5676178e-17, isigma 1.63540301e-16, mean weighted squared error 3.59114355e-30
+key 8, expanded: center 1.6778008e-17, isigma 1.60627408e-16, mean weighted squared error 3.25607431e-30
+key 9, expanded: center 1.57520661e-17, isigma 1.7223637e-16, mean weighted squared error 3.90528283e-30
+key 10, expanded: center 1.43316686e-17, isigma 1.67777526e-16, mean weighted squared error 3.63605845e-30
+key 11, expanded: center 1.44347988e-17, isigma 1.50366947e-16, mean weighted squared error 3.3264375e-30
+key 12, expanded: center 1.75459466e-17, isigma 1.67747664e-16, mean weighted squared error 3.6518774e-30
+key 13, expanded: center 1.5259252e-17, isigma 1.58886937e-16, mean weighted squared error 3.48721329e-30
+key 14, expanded: center 1.71379318e-17, isigma 1.59696279e-16, mean weighted squared error 3.34907394e-30
+key 15, expanded: center 1.96081206e-17, isigma 1.71568579e-16, mean weighted squared error 4.15992606e-30
+key 16, expanded: center 1.2444885e-17, isigma 1.60695727e-16, mean weighted squared error 3.69200429e-30
+key 17, expanded: center 1.36329912e-17, isigma 1.70186529e-16, mean weighted squared error 3.41700945e-30
+key 18, expanded: center 1.81893795e-17, isigma 1.55347379e-16, mean weighted squared error 3.34056015e-30
+key 19, expanded: center 1.26877569e-17, isigma 1.55460463e-16, mean weighted squared error 3.41189624e-30
+key 20, expanded: center 2.08111606e-17, isigma 1.62368985e-16, mean weighted squared error 4.33519699e-30
+key 21, expanded: center 1.37660093e-17, isigma 1.71562108e-16, mean weighted squared error 3.58520311e-30
+key 22, expanded: center 2.18513323e-17, isigma 1.56108691e-16, mean weighted squared error 3.49565105e-30
+key 23, expanded: center 2.03089452e-17, isigma 1.70206935e-16, mean weighted squared error 3.8213261e-30
+key 24, expanded: center 1.96668881e-17, isigma 1.59335373e-16, mean weighted squared error 3.61794662e-30
+key 25, expanded: center 1.5717207e-17, isigma 1.51495155e-16, mean weighted squared error 3.28003144e-30
+key 26, expanded: center 1.11040407e-17, isigma 1.50618232e-16, mean weighted squared error 3.49860025e-30
+key 27, expanded: center 1.3609196e-17, isigma 1.71306641e-16, mean weighted squared error 3.88052095e-30
+key 28, expanded: center 1.70751357e-17, isigma 1.69912669e-16, mean weighted squared error 4.09379844e-30
+key 29, expanded: center 1.57944575e-17, isigma 1.59151645e-16, mean weighted squared error 3.55913299e-30
+key 30, expanded: center 1.76116185e-17, isigma 1.6914121e-16, mean weighted squared error 3.36399799e-30
+key 31, expanded: center 1.99784385e-17, isigma 1.61886297e-16, mean weighted squared error 3.85972415e-30
+expanded: 32 common-output replays; maximum center error 2.18513323e-17, maximum per-position isigma error 1.74852846e-16, maximum mean weighted squared error 4.33519699e-30
+Exact integer reconstruction matched both signature parts and the left norm accumulator on all 32 expanded replays.
+Expanded keys attempted: 32, preflight rejected: 0.

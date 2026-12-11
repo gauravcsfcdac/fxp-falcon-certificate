@@ -1,0 +1,6 @@
+Uniform ideal attempt rejection envelope: <= 5.000000000e-05
+At 18446744073709551616 requests the cap-16 coupling failure is <= 2.814749767e-50 < 2^-160.
+The cap-2 union bound is 4.611686018e+10 (vacuous).
+Conditional on the ideal compressed predicate and fresh attempts.
+This comparison is between the ideal games; the separate weighted Rényi
+argument is needed to compare the capped C signer with the capped ideal game.

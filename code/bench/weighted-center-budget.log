@@ -1,0 +1,7 @@
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Sufficient per-traversal center energy sum(dmu_i^2): 7.603194000e-24
+Equivalent mean squared center error: 7.424994141e-27
+Conditional overall event probability <= 2^-126, including bad-prefix and ideal cap-16 coupling allowances.
+Requires a deterministic energy certificate for every prefix before the shared stop,
+local Gaussian moment hypotheses, aligned signing/encoding predicates and ideal randomness.

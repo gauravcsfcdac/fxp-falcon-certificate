@@ -1,0 +1,6 @@
+Input bound 2^-112: certified exponent >= 109.5691 (admitted) or 109.3630 (ordinary, if p >= 7/8), before RNG advantages.
+Input bound 2^-120: certified exponent >= 117.5179 (admitted) or 117.3118 (ordinary, if p >= 7/8), before RNG advantages.
+Input bound 2^-123: certified exponent >= 120.4987 (admitted) or 120.2926 (ordinary, if p >= 7/8), before RNG advantages.
+Input bound 2^-128: certified exponent >= 125.4668 (admitted) or 125.2607 (ordinary, if p >= 7/8), before RNG advantages.
+For a 2^-120 total target, sufficient conditions are an ordinary-key solver bound <= 2^-123, p >= 7/8, and combined RNG advantage <= 2^-124.
+These are sufficient assumptions, not concrete estimates of the open terms.

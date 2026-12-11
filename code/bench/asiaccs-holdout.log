@@ -1,0 +1,8 @@
+Completed keys: 1000/1000.
+Prospective fused implementation-hop arithmetic gate: 1000/1000 passed.
+Failed checks: {}
+One-sided 95% exact binomial lower limit: 0.997008 (IID key law).
+arb interval profile wall time: median 25.946 ms, p95 39.082 ms (1000 profiles); reducer median 0.625 ms.
+Largest fused energy fraction: 0.488839.
+Separate normalizer-span check at 2.0e-12: 992/1000 passed.
+Prospective gate excludes the span check, digest provisioning and KAT equivalence.

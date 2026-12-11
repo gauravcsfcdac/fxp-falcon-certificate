@@ -1,0 +1,8 @@
+Fixed loaded key versus three other keys; randomized messages.
+1,000,000 verified calls; independent signing seeds. Affinity pinned, clocks uncontrolled.
+CPU 4: n=124834/125166, median TSC ticks=901128/904977, Welch t=-1.447.
+CPU 5: n=125278/124722, median TSC ticks=900618/905672, Welch t=-1.818.
+CPU 7: n=124576/125424, median TSC ticks=892567/896576, Welch t=-0.577.
+CPU 9: n=125156/124844, median TSC ticks=900786/904496, Welch t=0.384.
+Sample-weighted within-CPU mean difference: -143415.6 TSC ticks; stratified Welch statistic: -1.612.
+The contrast is class 0 minus class 1. Clock and scheduler variability can lower power.

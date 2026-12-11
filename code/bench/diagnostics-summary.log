@@ -1,0 +1,28 @@
+Sample mean/variance deviations (standard errors) versus ideal Gaussian
+base           mean 2.18 variance 1.62
+binary32d8     mean 2.18 variance 1.62
+binary48d12    mean 2.18 variance 1.62
+binary56d16    mean 2.18 variance 1.62
+descent56      mean 1.96 variance 2.42
+expanded       mean 2.18 variance 1.62
+horner         mean 2.18 variance 1.62
+reject64       mean 2.18 variance 1.62
+segmented56    mean 2.18 variance 1.62
+threshold16    mean 1.43 variance 2.11
+threshold32    mean 2.67 variance 1.71
+threshold56    mean 1.30 variance 1.64
+
+Timing groups Welch t statistic (cutoff batches only)
+base           t=-1.49
+binary32d8     t=0.18
+binary48d12    t=-0.77
+binary56d16    t=-2.33
+expanded       t=-0.27
+horner         t=-0.75
+reject64       t=1.25
+segmented56    t=-1.37
+
+Threshold batch medians in ns per fresh threshold
+F=16 generate_ns=182.92 compare_ns=13.66
+F=32 generate_ns=319.39 compare_ns=13.18
+F=56 generate_ns=510.95 compare_ns=14.37

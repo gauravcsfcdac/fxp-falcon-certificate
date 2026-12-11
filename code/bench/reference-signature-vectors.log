@@ -1,0 +1,6 @@
+Shared serialized key, message and signing seed for each vector.
+Fixture 0: 64/64 byte-identical; all signatures verified in both builds.
+Fixture 1: 64/64 byte-identical; all signatures verified in both builds.
+Fixture 2: 64/64 byte-identical; all signatures verified in both builds.
+Fixture 3: 64/64 byte-identical; all signatures verified in both builds.
+Deterministic Braga comparison for the complete prototype; no isolation of individual changes.

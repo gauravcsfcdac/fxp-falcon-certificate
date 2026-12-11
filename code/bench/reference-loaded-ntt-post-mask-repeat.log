@@ -1,0 +1,13 @@
+native: 1536 verified, median 326543 TSC ticks, p95 18929811.
+emulated: 1536 verified, median 31519414 TSC ticks, p95 109264920.
+braga: 1536 verified, median 783178 TSC ticks, p95 37666189.
+loaded: 1536 verified, median 1470252 TSC ticks, p95 50040620.
+loaded-ntt: 1536 verified, median 928368 TSC ticks, p95 38977028.
+emulated/native median paired ratio: 70.8699.
+braga/native median paired ratio: 2.3805.
+loaded/native median paired ratio: 3.6510.
+loaded-ntt/native median paired ratio: 2.7915.
+Affinity pinned; turbo, P-core topology and fixed-frequency control unavailable.
+Loaded is the projected fused padded prototype; load and verification excluded from timing.
+Loaded NTT/schoolbook median paired ratio: 0.7762.
+Loaded NTT/Braga paired median ratios by round: 1.1673, 1.1663, 1.1701, 1.1679, 1.1669, 1.1614

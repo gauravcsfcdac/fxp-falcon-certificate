@@ -1,0 +1,6 @@
+key 0: modeled center energy <= 1.429148734e-24, 0.188 times the conditional budget
+key 1: modeled center energy <= 1.863154605e-24, 0.245 times the conditional budget
+key 2: modeled center energy <= 1.154261807e-24, 0.152 times the conditional budget
+key 3: modeled center energy <= 1.632879005e-24, 0.215 times the conditional budget
+4/4 trees meet the modeled weighted-energy allowance.
+Finite-key arithmetic model. No all-key or fused-code certificate is asserted.

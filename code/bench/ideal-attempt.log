@@ -1,0 +1,6 @@
+Ideal exact-Arithmetic Falcon-512 attempt, conditional on key and hashed target.
+Assumes all conditional Gaussian widths >= 1.25, exact orthogonal norm identity, and fresh ideal leaf randomness.
+Norm-rejection probability <= 4.993970747e-05
+Probability of any s2 coordinate outside [-2047,2047] <= 7.130884760e-31
+Compressed payload if both checks pass: at most 5639 bits (capacity 5688 bits).
+Uniform ideal compressed-attempt failure budget < 0.01 under the stated model.

@@ -1,0 +1,6 @@
+Loaded signing pilot: fixed fixture key versus three other fixture keys.
+Fixed: n=19856, median=417107, mean=454261.2 TSC ticks.
+Varied: n=20144, median=417520, mean=453163.5 TSC ticks.
+Welch t (all samples, fixed minus varied): 0.856.
+Single host affinity-pinned screen with independently scheduled signing seeds.
+Different key handles can also differ in cache behavior; the test does not locate a cause.

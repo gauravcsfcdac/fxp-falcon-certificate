@@ -1,0 +1,3 @@
+dynamic: 128/128 admitted, median baseline 798,223 TSC ticks, median guarded 1,542,356 TSC ticks, median paired overhead 593,631 TSC ticks
+expanded: 128/128 admitted, median baseline 381,968 TSC ticks, median guarded 597,589 TSC ticks, median paired overhead 214,714 TSC ticks
+All 256 forced-rejection requests returned the format error without changing the signature buffer.

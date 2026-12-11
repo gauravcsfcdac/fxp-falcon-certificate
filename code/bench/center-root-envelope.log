@@ -1,0 +1,7 @@
+Right sampled-polynomial merge envelope: 1.336463492e-13
+Root L-coefficient term under the illustrative bound: 2.592000000e-14
+Corrected-target envelope before downstream splits: 3.380312947e-12
+Ratio to the sufficient uniform leaf center allowance: 39.08
+Merge allowance if the root is allocated the entire leaf budget: 1.893831326e-15
+The scalar sup-norm envelope does not certify the needed center bound.
+The largest term is propagated FFT merge roundoff under this envelope, not a measured error or a lower bound.

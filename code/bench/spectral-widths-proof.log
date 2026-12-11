@@ -1,0 +1,6 @@
+Combined forward FFT Euclidean error <= 2.068441789e-15
+Root diagonal relative error <= 1.880404809e-16
+Leaf diagonal relative error after A/H recursion <= 1.923772896e-16
+Local normalized square-root error <= 1.816564268e-16
+Uniform standard-deviation error <= 1.044256622e-15
+Scope: authenticated generated-key expanded mode, explicit spectrum/diagonal checks, scalar Q64 arithmetic and the modeled normalization constants.

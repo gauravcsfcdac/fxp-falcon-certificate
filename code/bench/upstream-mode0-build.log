@@ -1,0 +1,43 @@
+mkdir build
+make -j -C ntrugen/src libntrugen.a
+CFLAGS="-DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g " make -j -C keygen_ref
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g   -c -o build/test_falcon.o test_falcon.c
+make[1]: warning: -j0 forced in submake: resetting jobserver mode.
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g   -c -o build/codec.o codec.c
+make[1]: Entering directory '/tmp/tmp.MXDi76rtJ2/ntrugen/src'
+clang -Wall -Wextra -Wshadow -Wundef -O3  -c -o ng_bat.o ng_bat.c
+clang -Wall -Wextra -Wshadow -Wundef -O3  -c -o ng_falcon.o ng_falcon.c
+make[1]: warning: -j0 forced in submake: resetting jobserver mode.
+make[1]: Entering directory '/tmp/tmp.MXDi76rtJ2/keygen_ref'
+mkdir build
+clang -Wall -Wextra -Wshadow -Wundef -O3  -c -o ng_fxp.o ng_fxp.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g  -Wall -Wextra -Wshadow -Wundef -O3 -c -o build/keygen.o keygen.c
+clang -Wall -Wextra -Wshadow -Wundef -O3  -c -o ng_gauss.o ng_gauss.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g  -Wall -Wextra -Wshadow -Wundef -O3 -c -o build/shake.o shake.c
+clang -Wall -Wextra -Wshadow -Wundef -O3  -c -o ng_hawk.o ng_hawk.c
+clang -Wall -Wextra -Wshadow -Wundef -O3  -c -o ng_mp31.o ng_mp31.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g  -Wall -Wextra -Wshadow -Wundef -O3 -c -o build/rng.o rng.c
+clang -Wall -Wextra -Wshadow -Wundef -O3  -c -o ng_ntru.o ng_ntru.c
+clang -Wall -Wextra -Wshadow -Wundef -O3  -c -o ng_poly.o ng_poly.c
+clang -Wall -Wextra -Wshadow -Wundef -O3  -c -o ng_zint31.o ng_zint31.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g  -Wall -Wextra -Wshadow -Wundef -O3 -c -o build/fpr.o fpr.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g  -Wall -Wextra -Wshadow -Wundef -O3 -c -o build/fft.o fft.c
+clang -Wall -Wextra -Wshadow -Wundef -O3  -c -o ng_prng.o ng_prng.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g  -Wall -Wextra -Wshadow -Wundef -O3 -c -o build/vrfy.o vrfy.c
+clang -Wall -Wextra -Wshadow -Wundef -O3  -c -o sha3.o sha3.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g   -c -o build/common.o common.c
+ar rcs libntrugen.a ng_bat.o ng_falcon.o ng_fxp.o ng_gauss.o ng_hawk.o ng_mp31.o ng_ntru.o ng_poly.o ng_zint31.o ng_prng.o sha3.o
+make[1]: Leaving directory '/tmp/tmp.MXDi76rtJ2/ntrugen/src'
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g   -c -o build/falcon.o falcon.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g   -c -o build/fft.o fft.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g   -c -o build/fpr.o fpr.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g   -c -o build/rng.o rng.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g   -c -o build/shake.o shake.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g   -c -o build/sign.o sign.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g   -c -o build/sign_ref.o sign_ref.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g   -c -o build/vrfy.o vrfy.c
+clang -DFALCON_FPR_MODE=0 -DTEST_REFERENCE -Wall -Wextra -Wshadow -Wundef -O3 -g   -c -o build/speed.o speed.c
+ar rcs build/libkeygen.a build/keygen.o build/shake.o build/rng.o build/fpr.o build/fft.o build/vrfy.o
+make[1]: Leaving directory '/tmp/tmp.MXDi76rtJ2/keygen_ref'
+clang  -o build/test_falcon build/test_falcon.o build/codec.o build/common.o build/falcon.o build/fft.o build/fpr.o build/rng.o build/shake.o build/sign.o build/sign_ref.o build/vrfy.o /tmp/tmp.MXDi76rtJ2/ntrugen/src/libntrugen.a  /tmp/tmp.MXDi76rtJ2/keygen_ref/build/libkeygen.a
+clang  -o build/speed build/speed.o build/codec.o build/common.o build/falcon.o build/fft.o build/fpr.o build/rng.o build/shake.o build/sign.o build/sign_ref.o build/vrfy.o ntrugen/src/libntrugen.a keygen_ref/build/libkeygen.a

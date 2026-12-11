@@ -1,0 +1,4 @@
+Verified 666-byte signatures: 8192; total attempts: 8192.
+Attempts per request: {1: 8192}.
+Norm rejections: 0; encoding rejections: 0.
+Public fixtures on the research scalar walker; observed rates are not ideal-game bounds.

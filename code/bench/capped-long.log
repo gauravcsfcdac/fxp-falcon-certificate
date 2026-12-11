@@ -1,0 +1,5 @@
+262144 deterministic research requests on 256 keys
+Statuses: {'0': 262144}
+FFT traversals: {'1': 262142, '2': 2}
+Median signing timestamp-counter ticks: 662,572
+All produced signatures were verified by the driver.

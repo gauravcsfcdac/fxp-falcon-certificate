@@ -1,0 +1,8 @@
+Fixed loaded key: all-zero versus random 32-byte messages.
+1,000,000 verified calls; independent signing seeds. Affinity pinned, clocks uncontrolled.
+CPU 12: n=124865/125135, median TSC ticks=899796/900275, Welch t=-0.788.
+CPU 13: n=124756/125244, median TSC ticks=899817/900007, Welch t=0.527.
+CPU 14: n=124756/125244, median TSC ticks=901004/900580, Welch t=0.057.
+CPU 15: n=125146/124854, median TSC ticks=895642/895214, Welch t=-0.267.
+Sample-weighted within-CPU mean difference: -17986.6 TSC ticks; stratified Welch statistic: -0.239.
+The contrast is class 0 minus class 1. Clock and scheduler variability can lower power.

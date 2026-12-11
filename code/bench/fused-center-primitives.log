@@ -1,0 +1,9 @@
+Q64 multiplication expands into in-range limbs and rounds within half an ulp.
+Signed decoding requires the rounded result in range and the target's arithmetic right shift.
+Exact mirror split: reciprocal diagonals swap children and negate the LDL coefficient (SMT).
+Pinned invsqrt8 and invsqrt2 errors are below 0.826 and 0.651 Q64 ulps.
+Fused degree-four split/merge operator perturbation <= 2.34 / 1 ulps;
+absolute joined rounding <= 1 ulp, assuming no intermediate overflow.
+fresh-key-profiles.log: 64/64 pass this arithmetic model; maximum budget fraction 0.343289.
+braga-tree-projected.log: 8/8 pass this arithmetic model; maximum budget fraction 0.344005.
+Exact mirror algebra and local rounding only; compiled caller ranges and code alignment remain open.

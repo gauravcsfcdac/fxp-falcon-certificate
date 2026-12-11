@@ -1,0 +1,7 @@
+native: 1536 verified, median 204234 TSC ticks, p95 418231.
+emulated: 1536 verified, median 2199000 TSC ticks, p95 2530546.
+braga: 1536 verified, median 376035 TSC ticks, p95 624551.
+emulated/native median paired ratio: 10.7306.
+braga/native median paired ratio: 1.8453.
+Affinity pinned; turbo, P-core topology and fixed-frequency control unavailable.
+Only unmodified baseline signers; certificate port not measured.

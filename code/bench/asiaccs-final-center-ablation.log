@@ -1,0 +1,11 @@
+weighted: 10000/10000 pass; budget fractions min/median/max 0.0681588/0.200356/0.589703; reducer median 7086.6 us/key
+weighted-triangle: 3208/10000 pass; budget fractions min/median/max 0.282815/1.16222/4.17818; reducer median 6185.5 us/key
+uniform-coordinate: 0/10000 pass; budget fractions min/median/max 77262.9/310369/1.18179e+06; reducer median 4583.6 us/key
+Cohort-wide coefficient maxima with weighted reducer: 2.88868 of budget.
+weighted-triangle/weighted energy ratio min/median/max: 4.14935/5.80626/8.02466
+uniform-coordinate/weighted energy ratio min/median/max: 1.03327e+06/1.54976e+06/2.22921e+06
+Largest certified center RMS upper bound: 6.617053886e-14.
+Shear/triangle energy ratio min/median/max: 0.124616/0.172228/0.241001.
+Center checks only; identical inputs and center budget; rotation envelope 2.34 ulps.
+Reducer time excludes interval profile generation, I/O, and signer admission.
+The ablations are local arithmetic models, not runs of the cited implementations.

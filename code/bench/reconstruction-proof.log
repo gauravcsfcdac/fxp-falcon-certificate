@@ -1,0 +1,6 @@
+Enforced absolute draw bound: 1048576
+Maximum reconstruction stage magnitude (including guard factor): 1.44115326e+17
+Q64 reconstruction coefficient error <= 1.83165032e-04
+Exact integer rounding follows when modular targets and basis identities hold.
+Research exact-target code rejects coefficients outside the signed 16-bit range before casting; such coefficients already violate the Falcon-512 norm limit.
+Scope: scalar reconstruction of bounded integer draws, separately from recursive center accuracy.

@@ -1,0 +1,14 @@
+mode,median_sign_Ir_first_100,median_expand_Ir_four_keys
+native,1336383.0,752033.0
+braga,3783363.0,2571293.0
+projected,3785411.0,2853923.0
+loaded-ntt,3887699.5,3154674.0
+Largest positive self-count deltas for prototype vs Braga, per signing call:
+  research_q56_sampler: +480003 mean Ir
+  research_target_residues: +143316 mean Ir
+  mq_iNTT: +107470 mean Ir
+  do_sign_tree: +44307 mean Ir
+  inner_fpr_div: +2048 mean Ir
+  ffSampling_fft_inner_right'2: +1916 mean Ir
+  ffSampling_fft_inner_left'2: +1270 mean Ir
+  research_width_stage: +256 mean Ir

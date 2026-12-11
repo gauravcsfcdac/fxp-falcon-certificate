@@ -1,0 +1,2 @@
+256/256 byte-identical fixture signatures carried the initial nonce.
+The refreshed prototype retained its first nonce; Braga can retry with that same nonce.

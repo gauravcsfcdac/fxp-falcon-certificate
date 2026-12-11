@@ -1,0 +1,5 @@
+{
+   timecop_functions
+   Memcheck:User
+   fun:timecop_*
+}

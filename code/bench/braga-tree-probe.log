@@ -1,0 +1,7 @@
+upstream: 0/8 widths certified; 8/8 have a direct width error proved over budget.
+  Direct width-error lower endpoints 3.8627e-13–1.9159e-12; max modeled width upper endpoint 1.9159e-12; max root coefficient error upper endpoint 1.1434e-09.
+defined: 0/8 widths certified; 8/8 have a direct width error proved over budget.
+  Direct width-error lower endpoints 3.8627e-13–1.9159e-12; max modeled width upper endpoint 1.9159e-12; max root coefficient error upper endpoint 1.1434e-09.
+projected: 8/8 widths certified; 0/8 have a direct width error proved over budget.
+  Direct width-error lower endpoints 2.7215e-16–2.8096e-16; max modeled width upper endpoint 4.4919e-16; max root coefficient error upper endpoint 5.9922e-18.
+Stored-tree comparison only. The pinned fused signing walker has a separate proof obligation.

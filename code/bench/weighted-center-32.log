@@ -1,0 +1,34 @@
+key 0: modeled center energy <= 1.429148734e-24, 0.188 times the conditional budget
+key 1: modeled center energy <= 1.863154605e-24, 0.245 times the conditional budget
+key 2: modeled center energy <= 1.154261807e-24, 0.152 times the conditional budget
+key 3: modeled center energy <= 1.632879005e-24, 0.215 times the conditional budget
+key 4: modeled center energy <= 1.198750087e-24, 0.158 times the conditional budget
+key 5: modeled center energy <= 8.286841314e-25, 0.109 times the conditional budget
+key 6: modeled center energy <= 1.337394513e-24, 0.176 times the conditional budget
+key 7: modeled center energy <= 1.418573021e-24, 0.187 times the conditional budget
+key 8: modeled center energy <= 8.825154477e-25, 0.116 times the conditional budget
+key 9: modeled center energy <= 7.883896852e-25, 0.104 times the conditional budget
+key 10: modeled center energy <= 1.399913903e-24, 0.184 times the conditional budget
+key 11: modeled center energy <= 1.167050286e-24, 0.153 times the conditional budget
+key 12: modeled center energy <= 1.495269505e-24, 0.197 times the conditional budget
+key 13: modeled center energy <= 1.192147923e-24, 0.157 times the conditional budget
+key 14: modeled center energy <= 1.160380051e-24, 0.153 times the conditional budget
+key 15: modeled center energy <= 8.459358215e-25, 0.111 times the conditional budget
+key 16: modeled center energy <= 8.400933754e-25, 0.110 times the conditional budget
+key 17: modeled center energy <= 1.032757103e-24, 0.136 times the conditional budget
+key 18: modeled center energy <= 2.388349225e-24, 0.314 times the conditional budget
+key 19: modeled center energy <= 1.325729634e-24, 0.174 times the conditional budget
+key 20: modeled center energy <= 2.148565962e-24, 0.283 times the conditional budget
+key 21: modeled center energy <= 1.436665070e-24, 0.189 times the conditional budget
+key 22: modeled center energy <= 1.027054551e-24, 0.135 times the conditional budget
+key 23: modeled center energy <= 1.848910582e-24, 0.243 times the conditional budget
+key 24: modeled center energy <= 1.021563155e-24, 0.134 times the conditional budget
+key 25: modeled center energy <= 1.006836923e-24, 0.132 times the conditional budget
+key 26: modeled center energy <= 1.205759150e-24, 0.159 times the conditional budget
+key 27: modeled center energy <= 1.393408639e-24, 0.183 times the conditional budget
+key 28: modeled center energy <= 1.284313106e-24, 0.169 times the conditional budget
+key 29: modeled center energy <= 1.106663044e-24, 0.146 times the conditional budget
+key 30: modeled center energy <= 1.019284579e-24, 0.134 times the conditional budget
+key 31: modeled center energy <= 8.884217576e-25, 0.117 times the conditional budget
+32/32 trees meet the modeled weighted-energy allowance.
+Finite-key arithmetic model. No all-key or fused-code certificate is asserted.

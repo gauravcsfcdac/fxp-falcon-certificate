@@ -1,0 +1,8 @@
+Nonzero-imaginary LDL fallback calls: 0
+dynamic: 12 keys, 12288 sorted leaf widths, max error 3.6528655e-9 (key 7), max per-key isigma RMSE 7.4142548e-10, max sigma error 1.0965989e-8
+expanded: 12 keys, 12288 sorted leaf widths, max error 2.2710003e-12 (key 4), max per-key isigma RMSE 3.9750764e-13, max sigma error 5.0761034e-12
+Expanded stored widths: max sorted isigma error 1.7859781e-12
+expanded normalization: 3072 evaluations, maximum local isigma error 1.7083776e-16
+mirror reconstruction: 6144 evaluations, maximum local isigma error 3.841309e-17
+dynamic normalization: 12288 evaluations, maximum local isigma error 1.7083776e-16
+Sorted-width diagnostics only; pairing does not certify per-position errors.

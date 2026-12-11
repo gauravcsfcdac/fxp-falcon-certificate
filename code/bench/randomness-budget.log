@@ -1,0 +1,5 @@
+Fresh-byte acceptance lower bound: 0.277955339
+At 600 proposals per leaf, truncation probability < 2^-171 (3.289256161e-52) over 18446744073709551616 requests.
+Resource limits: at most 295147905179352825856 streams, 54067208 ChaCha blocks per stream, 15957823180096346540944130048 blocks total, and 17266152452992140312576 RNG XOF bytes.
+Concrete transfer adds the stopped hybrid distinguishing advantages and its truncation gap.
+No numerical security bound is assigned to either concrete primitive.

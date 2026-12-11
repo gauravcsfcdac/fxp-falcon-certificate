@@ -1,0 +1,13 @@
+weighted: 64/64 pass; budget fractions min/median/max 0.0921434/0.146752/0.260775; reducer median 6288.6 us/key
+weighted-triangle: 44/64 pass; budget fractions min/median/max 0.441886/0.851621/1.80203; reducer median 6356.3 us/key
+uniform-coordinate: 0/64 pass; budget fractions min/median/max 162009/295695/667267; reducer median 5060.6 us/key
+Cohort-wide coefficient maxima with weighted reducer: 0.713248 of budget.
+weighted-triangle/weighted energy ratio min/median/max: 4.63384/5.78542/7.16468
+uniform-coordinate/weighted energy ratio min/median/max: 1.61106e+06/1.99376e+06/2.55879e+06
+Largest certified center RMS upper bound: 4.400283348e-14.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+At largest cohort weighted bound, conditional implementation-hop exponent >= 126.843453 for a 2^-128 ideal-walker event.
+Center checks only; identical stored profile inputs and center budget.
+Reducer time excludes interval profile generation, I/O, and signer admission.
+The ablations are local arithmetic models, not runs of the cited implementations.

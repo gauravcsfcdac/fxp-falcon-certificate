@@ -1,0 +1,5 @@
+guarded: n=1536, median=929156 TSC ticks, p95=1642587 TSC ticks, retry rows=0
+fixed: n=1536, median=1259124 TSC ticks, p95=1878706 TSC ticks, retry rows=0
+refreshed: n=1536, median=1241257 TSC ticks, p95=1574581 TSC ticks, retry rows=0
+fixed/guarded median matched-pair ratio: 1.3277
+refreshed/guarded median matched-pair ratio: 1.3145

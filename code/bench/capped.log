@@ -1,0 +1,10 @@
+q56-cap1: status {'0': 6144}; attempts {'1': 6144}
+  dynamic: median 1,844,612 timestamp-counter ticks
+  expanded: median 657,253 timestamp-counter ticks
+q56-cap2: status {'0': 6144}; attempts {'1': 6144}
+  dynamic: median 1,849,052 timestamp-counter ticks
+  expanded: median 658,497 timestamp-counter ticks
+baseline-cap1: status {'0': 6144}; attempts {'1': 6144}
+  dynamic: median 1,777,440 timestamp-counter ticks
+  expanded: median 623,272 timestamp-counter ticks
+Forced norm and padding retry tests exhausted the same request budget and preserved caller signature buffers.

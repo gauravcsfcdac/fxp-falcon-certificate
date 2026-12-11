@@ -1,0 +1,17 @@
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Full-key normalizer span using only width floor: 1.650541380e-10.
+Padded unary overflow on a fresh uniform target: <= 2.298699253e-06.
+Total ideal padded attempt rejection: <= 5.223840672e-05.
+Cap-16 exhaustion union bound: <= 5.672290722e-50.
+Prequeried/repeated nonce-input stop: < 2^-183 for 2^64 classical hash queries.
+Existing scalar ceiling: implementation-hop loss <= 1.218613 bits at 2^-128,
+before RNG advantages, for refreshed nonces and the classical random-oracle interface.
+Normalized joint coefficients: center 1.069056000, width 14.234419200.
+Normalized loss evaluates to 0.968154273 bits; certified upper bound 0.969 bits under the same scalar hypotheses.
+With idealized leaf counts, loss evaluates to 0.974981330 bits; certified upper bound 0.976 bits.
+The unary bound averages over a fresh target; it does not apply to a fixed target.

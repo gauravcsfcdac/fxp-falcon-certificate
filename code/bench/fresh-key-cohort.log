@@ -1,0 +1,8 @@
+Fresh host-entropy Falcon-512 keys: 61/64 passed complete admission.
+Expanded-tree and leaf-width preflight: 64/64 passed.
+Certificate gate normalizer: 3 failed among preflight passes.
+One-sided 95% lower confidence limit: 0.883283.
+Admitted center fraction of budget: 0.092143–0.260775.
+Admitted basis fraction of budget: 0.006624–0.014564.
+Admitted width fraction of budget: 0.378564–0.446615.
+Admitted normalizer fraction of budget: 0.086306–0.948869.

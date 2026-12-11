@@ -1,0 +1,6 @@
+RCDT vs infinite half-Gaussian L1 <= 2.981480262e-20
+binary32d8: acceptance <= 1.816417711e-07, finite-law TV <= 1.453134169e-06, infinite-law TV <= 1.453134169e-06
+binary48d12: acceptance <= 2.587954812e-12, finite-law TV <= 2.070363849e-11, infinite-law TV <= 2.070363873e-11
+binary56d16: acceptance <= 4.991616207e-15, finite-law TV <= 3.993292966e-14, infinite-law TV <= 3.993316818e-14
+segmented56: acceptance <= 5.429345618e-15, infinite-law TV <= 4.343500346e-14
+Verified: exact Taylor coefficient floors, constant envelopes, and Q16/Q32/Q48/Q56 Horner/expanded range for j=0..18.

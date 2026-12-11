@@ -1,0 +1,4 @@
+Five-step normalized reciprocal error < 4.0000000 Q64 ulps
+Division absolute error <= (6|a/b|+2) Q64 ulps when positive denominator normalization is in range, b >= 1/2.
+For |a/b| <= 1: <= 4.336809e-19; for |a/b| <= 24: <= 7.914676e-18.
+This is a local scalar arithmetic bound. Recursive propagation through the Gram and LDL tree and the all-history center bound remain separate obligations.

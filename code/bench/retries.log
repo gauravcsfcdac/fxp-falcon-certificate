@@ -1,0 +1,4 @@
+dynamic compressed: 1024 verified requests; 0 padding retries; 0 norm retries; traversal histogram {1: 1024}
+dynamic padded: 1024 verified requests; 0 padding retries; 0 norm retries; traversal histogram {1: 1024}
+expanded compressed: 1024 verified requests; 0 padding retries; 0 norm retries; traversal histogram {1: 1024}
+expanded padded: 1024 verified requests; 0 padding retries; 0 norm retries; traversal histogram {1: 1024}

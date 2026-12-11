@@ -1,0 +1,35 @@
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+upstream: 1000/1000 proved over gate, 0/1000 certified within; 982/982 range-pass keys proved over gate.
+  arithmetic min / median / max: 2.073969712e-13 / 8.670500050e-13 / 1.985770570e-11 (worst key 985)
+  relative-width-max min / median / max: 1.344422158e-13 / 5.320467763e-13 / 1.148278345e-11 (worst key 985)
+  width-energy min / median / max: 5.718274725e-24 / 7.814682810e-23 / 1.692149031e-20 (worst key 985)
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+  Width charge at min / median / max upper endpoints: 1.110632823e+00 / 1.517808019e+01 / 3.286579162e+03 bits.
+defined: 1000/1000 proved over gate, 0/1000 certified within; 982/982 range-pass keys proved over gate.
+  arithmetic min / median / max: 2.073969712e-13 / 8.670500050e-13 / 1.985770570e-11 (worst key 985)
+  relative-width-max min / median / max: 1.344422158e-13 / 5.320467763e-13 / 1.148278345e-11 (worst key 985)
+  width-energy min / median / max: 5.718274725e-24 / 7.814682810e-23 / 1.692149031e-20 (worst key 985)
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+  Width charge at min / median / max upper endpoints: 1.110632823e+00 / 1.517808019e+01 / 3.286579162e+03 bits.
+projected: 0/1000 proved over gate, 1000/1000 certified within; 0/982 range-pass keys proved over gate.
+  arithmetic min / median / max: 3.473392270e-16 / 4.368088466e-16 / 4.830558242e-16 (worst key 915)
+  relative-width-max min / median / max: 2.185516762e-16 / 2.565643551e-16 / 2.769603148e-16 (worst key 915)
+  width-energy min / median / max: 2.145405544e-29 / 2.764427866e-29 / 3.357243430e-29 (worst key 95)
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+  Width charge at min / median / max upper endpoints: 4.166917351e-06 / 5.369214445e-06 / 6.520611422e-06 bits.

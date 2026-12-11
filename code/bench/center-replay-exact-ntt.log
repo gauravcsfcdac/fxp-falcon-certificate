@@ -1,0 +1,11 @@
+key 0, dynamic: center 5.75966858e-14, isigma 1.6690919e-16
+key 0, expanded: center 1.53613868e-17, isigma 1.6690919e-16
+key 1, dynamic: center 5.60745758e-14, isigma 1.67320082e-16
+key 1, expanded: center 2.03255335e-17, isigma 1.67320082e-16
+key 2, dynamic: center 6.01084158e-14, isigma 1.64958908e-16
+key 2, expanded: center 1.73491302e-17, isigma 1.64958908e-16
+key 3, dynamic: center 4.71639362e-14, isigma 1.7124035e-16
+key 3, expanded: center 1.66067057e-17, isigma 1.7124035e-16
+dynamic: 4 common-output replays; maximum center error 6.01084158e-14, maximum per-position isigma error 1.7124035e-16
+expanded: 4 common-output replays; maximum center error 2.03255335e-17, maximum per-position isigma error 1.7124035e-16
+Exact integer reconstruction matched both signature parts and the left norm accumulator on all four expanded replays.

@@ -1,0 +1,4 @@
+upstream/fixed-point-c/inner.h:853:9: runtime error: load of misaligned address 0x7ffe6a12409a for type 'uint64_t', which requires 8 byte alignment
+0x7ffe6a12409a: note: pointer points here
+ c7 bb  1a b2 62 41 49 d9 27 c9  61 dd f6 b7 7a 4b dd de  dc a6 0c 34 15 f8 d7 7f  40 03 ba d6 7b 96
+              ^ 

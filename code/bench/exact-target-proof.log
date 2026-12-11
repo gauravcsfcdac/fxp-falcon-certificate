@@ -1,0 +1,6 @@
+All 12289 canonical residues give the same Q64 rounding without 128-bit division.
+Largest certified twiddle component error < 0.990112 ulps
+Integer polynomial forward FFT complex error <= 5.633665e-14
+FFT/iFFT integer coefficient recovery error <= 1.126183e-13
+Fractional residual target complex FFT error <= 5.088702e-16
+Scope: scalar Q64 FFT/iFFT on signed-byte secret polynomials and exact residues; excludes LDL and recursive center updates.

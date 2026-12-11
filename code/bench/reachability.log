@@ -1,0 +1,12 @@
+First isigma encoding with ccs >= 1: 14435950560918633889
+Exact ccs = 1 encodings: [14435950560918633889, 14435950560918633889]
+Research guard: [10132789933375200009, 14435950560918633888], proved 0 < ccs < 1 and nominal width interval.
+Exact unrounded normalization onset diagonal: 16822.412099999994918586419825656931
+Largest admitted Q32 dual norm encoding: 16822.412099999841302633285522460938
+Diagonal headroom with exact dual mean <= Q32 cap: 1.536159531343e-10
+Corresponding real isigma headroom: 3.573088062930e-15
+Sufficient combined budget: if true dual mean can exceed the Q32 cap by
+at most 1e-10, an absolute leaf isigma error <= 1e-15 still excludes onset.
+First root half: exact diagonal <= 16822, isigma error <= 9e-6 suffices.
+dynamic: 128 keys, 131072 calls, max 14434057341506885780 (key 111), gap 0.00010263163, ccs=1 0, ccs>1 0, isigma>=1 0
+expanded: 128 keys, 131072 calls, max 14434057341506885780 (key 111), gap 0.00010263163, ccs=1 0, ccs>1 0, isigma>=1 0

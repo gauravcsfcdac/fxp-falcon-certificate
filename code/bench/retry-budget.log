@@ -1,0 +1,41 @@
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Illustration: exact-target Q56, assumed uniform center error <= 1e-15 and width error <= 1.05e-15.
+Order 256, 2^64 requests, ideal capped or retrying game event probability <= 2^-128.
+The failure probability bound is for the ideal one-attempt comparator.
+Exact compressed comparator failure bound (under its hypotheses): 4.993970747e-05
+  failure <= 0, cap 1        : conditional bit-loss upper bound 0.846690
+  failure <= 0, cap 2        : conditional bit-loss upper bound 0.846690
+  failure <= 0, cap 4        : conditional bit-loss upper bound 0.846690
+  failure <= 0, cap unbounded: conditional bit-loss upper bound 0.846690
+  failure <= 4.99397e-05, cap 1        : conditional bit-loss upper bound 0.846690
+  failure <= 4.99397e-05, cap 2        : conditional bit-loss upper bound 0.849140
+  failure <= 4.99397e-05, cap 4        : conditional bit-loss upper bound 0.849158
+  failure <= 4.99397e-05, cap unbounded: conditional bit-loss upper bound 0.849158
+  failure <= 0.01, cap 1        : conditional bit-loss upper bound 0.846690
+  failure <= 0.01, cap 2        : conditional bit-loss upper bound 0.881359
+  failure <= 0.01, cap 4        : conditional bit-loss upper bound 0.885173
+  failure <= 0.01, cap unbounded: conditional bit-loss upper bound 0.885211
+  failure <= 0.1, cap 1        : conditional bit-loss upper bound 0.846690
+  failure <= 0.1, cap 2        : conditional bit-loss upper bound 0.956323
+  failure <= 0.1, cap 4        : conditional bit-loss upper bound 1.001956
+  failure <= 0.1, cap unbounded: conditional bit-loss upper bound 1.007026
+  failure <= 0.25, cap 1        : conditional bit-loss upper bound 0.846690
+  failure <= 0.25, cap 2        : conditional bit-loss upper bound 1.020035
+  failure <= 0.25, cap 4        : conditional bit-loss upper bound 1.150044
+  failure <= 0.25, cap unbounded: conditional bit-loss upper bound 1.193381
+  failure <= 0.5, cap 1        : conditional bit-loss upper bound 0.846690
+  failure <= 0.5, cap 2        : conditional bit-loss upper bound 1.091837
+  failure <= 0.5, cap 4        : conditional bit-loss upper bound 1.387756
+  failure <= 0.5, cap unbounded: conditional bit-loss upper bound 1.683675
+  failure <= 0.75, cap 1        : conditional bit-loss upper bound 0.846690
+  failure <= 0.75, cap 2        : conditional bit-loss upper bound 1.146933
+  failure <= 0.75, cap 4        : conditional bit-loss upper bound 1.632132
+  failure <= 0.75, cap unbounded: conditional bit-loss upper bound 3.087731
+  failure <= 0.9, cap 1        : conditional bit-loss upper bound 0.846690
+  failure <= 0.9, cap 2        : conditional bit-loss upper bound 1.175590
+  failure <= 0.9, cap 4        : conditional bit-loss upper bound 1.783620
+  failure <= 0.9, cap unbounded: conditional bit-loss upper bound 7.255895
+Certified sufficient uniform center allowance for 2-bit loss with unbounded retries, under the other hypotheses: 8.654518495e-14
+2^64 times the cap-2 abort bound at ideal failure 1e-2: 1.844674e+15 (vacuous as a coupling to an uncapped game).
+The assumed uniform parameter errors and alignment of the ideal and implemented games are open.

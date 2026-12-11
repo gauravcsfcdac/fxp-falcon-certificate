@@ -1,0 +1,6 @@
+The loaded attempt probe reproduces all uninstrumented Clang signature bytes.
+1,000,000 shared inputs; every returned padded signature verified.
+Both rejected the first traversal: 2.
+Only Braga accepted: 0; only prototype accepted: 0.
+Both accepted with different signature bytes: 136.
+First-traversal acceptance or accepted-byte disagreements: 136.

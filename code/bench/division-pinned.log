@@ -1,0 +1,2 @@
+upstream/fixed-point-c/fpr.c:3494:23: runtime error: passing zero to clz(), which is not a valid argument
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior upstream/fixed-point-c/fpr.c:3494:23 

@@ -1,0 +1,15 @@
+exact-schoolbook-cap2: status {'0': 6144}; attempts {'1': 6144}
+  dynamic: median 1,837,445 timestamp-counter ticks
+  expanded: median 1,075,933 timestamp-counter ticks
+exact-ntt-cap2: status {'0': 6144}; attempts {'1': 6144}
+  dynamic: median 1,833,458 timestamp-counter ticks
+  expanded: median 669,931 timestamp-counter ticks
+spectral-ntt-cap2: status {'0': 6144}; attempts {'1': 6144}
+  dynamic: median 1,834,332 timestamp-counter ticks
+  expanded: median 669,069 timestamp-counter ticks
+spectral-cheb-ntt-cap2: status {'0': 6144}; attempts {'1': 6144}
+  dynamic: median 11,294,376 timestamp-counter ticks
+  expanded: median 1,885,932 timestamp-counter ticks
+generic-ntt-cap2: status {'0': 6144}; attempts {'1': 6144}
+  dynamic: median 13,596,772 timestamp-counter ticks
+  expanded: median 2,123,140 timestamp-counter ticks

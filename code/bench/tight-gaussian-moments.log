@@ -1,0 +1,7 @@
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Tilted Gaussian moment bounds: E[X²] <= 3.48, E[X⁴] <= 36.2.
+At the existing 7.603194e-24 energy ceiling, implementation-hop loss <= 1.218498 bits.
+Same 2-bit budget allows squared center energy 2.390000e-23, or RMS center error 1.527738e-13.
+At the worst archived cohort energy, implementation-hop loss <= 0.951660 bits.
+Scope: existing scalar walker and Q56 model; no port or change to admission gates.

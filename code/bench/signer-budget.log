@@ -1,0 +1,18 @@
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Direction: Q56 implementation || ideal infinite Gaussian, identical encoded inputs.
+Uniform chi-square over proposal support: 4.156743522e-26
+Uniform full leaf chi-square upper bound: 2.067135936e-24
+Upper bound on the normalized likelihood ratio: 1.000000000001
+Ideal accepted mass outside proposal support: <= 2.025568500e-24
+Illustration: 2^64 requests, one 1024-leaf traversal per request.
+  order   2: D_leaf <= 2.067136e-24, D_transcript <= 3.904709e-02, illustrative bit loss <= 64.028167
+  order  16: D_leaf <= 2.358108e-24, D_transcript <= 4.454340e-02, illustrative bit loss <= 8.060246
+  order  32: D_leaf <= 2.690647e-24, D_transcript <= 5.082489e-02, illustrative bit loss <= 4.071033
+  order  64: D_leaf <= 3.355726e-24, D_transcript <= 6.338788e-02, illustrative bit loss <= 2.090020
+  order 128: D_leaf <= 4.685884e-24, D_transcript <= 8.851385e-02, illustrative bit loss <= 1.126701
+  order 256: D_leaf <= 7.346200e-24, D_transcript <= 1.387658e-01, illustrative bit loss <= 0.699415
+  order 256, cap 1 traversals/request: illustrative bit loss <= 0.699415
+  order 256, cap 2 traversals/request: illustrative bit loss <= 0.898829
+  order 256, cap 4 traversals/request: illustrative bit loss <= 1.297659
+Reverse direction on full support: infinite (allowed r=0, narrowest width, j=18 and b=1 have a zero cutoff but positive ideal mass).

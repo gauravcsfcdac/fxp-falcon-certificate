@@ -1,0 +1,5 @@
+key 0: root component error <= 4.0493061E-18, stored subtree component error <= 1.669634003E-16
+key 1: root component error <= 2.6698743E-18, stored subtree component error <= 1.673200818E-16
+key 2: root component error <= 2.5455335E-18, stored subtree component error <= 1.649589085E-16
+key 3: root component error <= 1.7271253E-18, stored subtree component error <= 1.712403503E-16
+192-bit directed interval calculations on four keys, with all stored tree positions paired.

@@ -1,0 +1,6 @@
+Instrumented outputs and attempt flags match the full audit on all 100 inputs.
+Requests: 100. Aligned proposals: 178444. Divergent sampled prefixes: 0.
+Per-request first-order center-only coin estimate: 9.014329855e-08
+Per-request sum of paired cutoff differences: 9.015131064e-08
+Per-request sum for coin decision or lazy-byte count: 7.085210785e-07
+Per-request floor-crossing estimate under a uniform fractional-center model: 1.599630119e-07

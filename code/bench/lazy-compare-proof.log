@@ -1,0 +1,4 @@
+Read-length marginal: P(L >= k) = 256^-(k-1) for k=1,...,8.
+Joint acceptance at length k: cutoff byte k / 256^k.
+Equal accept and length marginals can give first-byte acceptance 1/256 versus 1/512.
+The witness compares abstract cutoffs and does not estimate leakage of actual Q56 inputs.

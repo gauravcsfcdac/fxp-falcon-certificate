@@ -1,0 +1,91 @@
+Maximum unmodified Braga modeled width upper endpoint: 1.9158505138023e-12.
+Width sensitivity assumes the other signer hypotheses independently hold.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Uniform width allowance 1.0500000e-15: moment exponent 0.458154 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Uniform width allowance 3.0000000e-14: moment exponent 0.636933 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Uniform width allowance 1.9158505e-12: moment exponent 730.467724 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+upstream key 0: width energy [2.401541e-22, 2.401546e-22]; added moment exponent <= 46.644063 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+upstream key 1: width energy [1.133725e-22, 1.133729e-22]; added moment exponent <= 22.019869 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+upstream key 2: width energy [6.763331e-23, 6.763351e-23]; added moment exponent <= 13.136129 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+upstream key 3: width energy [1.072044e-22, 1.072048e-22]; added moment exponent <= 20.821864 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+upstream key 4: width energy [9.341137e-23, 9.341167e-23]; added moment exponent <= 18.142896 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+upstream key 5: width energy [3.512442e-23, 3.512462e-23]; added moment exponent <= 6.822085 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+upstream key 6: width energy [2.341214e-22, 2.341218e-22]; added moment exponent <= 45.472347 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+upstream key 7: width energy [3.434945e-23, 3.434963e-23]; added moment exponent <= 6.671563 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+defined key 0: width energy [2.401541e-22, 2.401546e-22]; added moment exponent <= 46.644063 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+defined key 1: width energy [1.133725e-22, 1.133729e-22]; added moment exponent <= 22.019869 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+defined key 2: width energy [6.763331e-23, 6.763351e-23]; added moment exponent <= 13.136129 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+defined key 3: width energy [1.072044e-22, 1.072048e-22]; added moment exponent <= 20.821864 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+defined key 4: width energy [9.341137e-23, 9.341167e-23]; added moment exponent <= 18.142896 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+defined key 5: width energy [3.512442e-23, 3.512462e-23]; added moment exponent <= 6.822085 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+defined key 6: width energy [2.341214e-22, 2.341218e-22]; added moment exponent <= 45.472347 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+defined key 7: width energy [3.434945e-23, 3.434963e-23]; added moment exponent <= 6.671563 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+projected key 0: width energy [2.612595e-29, 2.632797e-29]; added moment exponent <= 0.000005 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+projected key 1: width energy [3.010639e-29, 3.033897e-29]; added moment exponent <= 0.000006 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+projected key 2: width energy [2.505078e-29, 2.524343e-29]; added moment exponent <= 0.000005 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+projected key 3: width energy [2.700779e-29, 2.721508e-29]; added moment exponent <= 0.000005 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+projected key 4: width energy [2.830469e-29, 2.851737e-29]; added moment exponent <= 0.000006 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+projected key 5: width energy [2.678109e-29, 2.698190e-29]; added moment exponent <= 0.000005 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+projected key 6: width energy [2.422996e-29, 2.441982e-29]; added moment exponent <= 0.000005 bits.
+Ideal attempt normalizer lower bound: 0.277955339
+Unnormalized supported second-moment terms (arithmetic+RCDT, cross, cutoff): 1.155389e-26, 3.874706e-35, 4.003508e-33
+projected key 7: width energy [3.376746e-29, 3.401247e-29]; added moment exponent <= 0.000007 bits.
+Earlier span failures and totals by backend: {'mpmath': 3} / {'mpmath': 64}.
+Later span failures and totals by backend: {'mpmath': 14, 'arb': 65} / {'mpmath': 1536, 'arb': 8464}.
+Plug-in binomial P(at least 3/64 failures): 1.435957%.
+Empirical appendix conditioning cost: 0.011443 bits.
+One-sided 95% conservative failure limit: 0.00952; conditioning cost <= 0.013800 bits (IID keys).
+Paired NTT/Braga ratios by round at uncontrolled clocks: 1.0924, 1.0983, 1.0889, 1.0932, 1.1027, 1.0799.

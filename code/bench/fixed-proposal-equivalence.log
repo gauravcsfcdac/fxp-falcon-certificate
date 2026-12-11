@@ -1,0 +1,5 @@
+UNSAT: fixed 64-bit comparison and lazy 8-byte comparison differ on the same word.
+UNSAT: masked shift and previous saturating branch differ for any Q56 exponent.
+UNSAT: certified guard mask disagrees with the old guard or parameter selection.
+These checks preserve the fresh-byte proposal distribution, not KAT byte consumption.
+They do not verify machine code or eliminate the rejection loop's timing dependence.

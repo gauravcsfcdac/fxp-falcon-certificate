@@ -1,0 +1,4 @@
+Defined control: 0/8 width passes; maximum width error 1.91585051e-12, root LDL error 1.14344344e-09.
+Root only: 0/8 width passes; maximum width error 1.91585051e-12, root LDL error 5.99215700e-18.
+Subtree only: 8/8 width passes; maximum width error 4.49188257e-16, root LDL error 1.14344344e-09.
+Root and subtree: 8/8 width passes; maximum width error 4.49188257e-16, root LDL error 5.99215700e-18.

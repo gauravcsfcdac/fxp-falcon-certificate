@@ -1,0 +1,4 @@
+Ideal subtree bound: Pr[|one real spectral residual component| > 135*sqrt(subtree coefficient count)].
+One component tail <= 6.658995804e-74
+Union over 2^64 ideal compressed requests and geometric retries <= 8.050634006e-50
+Requires the exact subtree Gram eigenvalue floor 510, minimum leaf width 1.25, and exact orthogonal Gaussian recursion. The finite-precision center propagation on this event is a separate proof obligation.

@@ -1,0 +1,4 @@
+Ideal bad-prefix probability < 2^-163.
+Under the stopped transcript divergence budget, candidate bad-prefix probability < 2^-160.
+The comparison must stop on the same observable-from-prefix certificate event in both games.
+A numeric center propagation bound before the stopping prefix remains required.

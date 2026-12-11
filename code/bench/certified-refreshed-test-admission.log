@@ -1,0 +1,42 @@
+key=0 listed status=0 traversals=1
+key=0 norm retry then success status=0 traversals=2
+key=0 encoding retry then success status=0 traversals=2
+key=0 norm cap exhausted status=-6 traversals=16
+key=0 encoding cap exhausted status=-6 traversals=16
+key=0 mixed cap exhausted status=-6 traversals=16
+key=0 altered basis status=-3 traversals=0
+key=0 altered tree status=-3 traversals=0
+key=0 other format status=-3 traversals=0
+key=0 dynamic status=-3 traversals=0
+key=1 listed status=0 traversals=1
+key=1 norm retry then success status=0 traversals=2
+key=1 encoding retry then success status=0 traversals=2
+key=1 norm cap exhausted status=-6 traversals=16
+key=1 encoding cap exhausted status=-6 traversals=16
+key=1 mixed cap exhausted status=-6 traversals=16
+key=1 altered basis status=-3 traversals=0
+key=1 altered tree status=-3 traversals=0
+key=1 other format status=-3 traversals=0
+key=1 dynamic status=-3 traversals=0
+key=2 listed status=0 traversals=1
+key=2 norm retry then success status=0 traversals=2
+key=2 encoding retry then success status=0 traversals=2
+key=2 norm cap exhausted status=-6 traversals=16
+key=2 encoding cap exhausted status=-6 traversals=16
+key=2 mixed cap exhausted status=-6 traversals=16
+key=2 altered basis status=-3 traversals=0
+key=2 altered tree status=-3 traversals=0
+key=2 other format status=-3 traversals=0
+key=2 dynamic status=-3 traversals=0
+key=3 listed status=0 traversals=1
+key=3 norm retry then success status=0 traversals=2
+key=3 encoding retry then success status=0 traversals=2
+key=3 norm cap exhausted status=-6 traversals=16
+key=3 encoding cap exhausted status=-6 traversals=16
+key=3 mixed cap exhausted status=-6 traversals=16
+key=3 altered basis status=-3 traversals=0
+key=3 altered tree status=-3 traversals=0
+key=3 other format status=-3 traversals=0
+key=3 dynamic status=-3 traversals=0
+key=4 unlisted status=-3 traversals=0
+streaming finish rejected in refreshed build

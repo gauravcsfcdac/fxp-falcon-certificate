@@ -1,0 +1,36 @@
+...........................................................              [100%]
+=============================== warnings summary ===============================
+fxp/samplerz_fxp.py:134
+  <workspace>/upstream/fxp-falcon-py/fxp/samplerz_fxp.py:134: BeartypeDecorHintPep585DeprecationWarning: Function samplerz_fxp.basesampler() parameter "randombytes" PEP 484 type hint typing.Callable[[int], bytes] deprecated by PEP 585. This hint may be removed at some unspecified future date. CPython "typing" devs whose spaghetti code you depend on originally intended to schedule this hint for removal after releasing Python 3.14 on October 7th, 2025. You may have noticed that 2025 was a billion years ago. Nothing happened. Nothing got removed or even scheduled for removal. How lucky does your CI feel today? If the answer is anything except "Super-lucky, thanks for asking", either:
+  * Import this hint from "beartype.typing" rather than "typing".
+  * Globally silence this warning by adding to your top-level "{muh_package}.__init__" submodule:
+  	from beartype.roar import BeartypeDecorHintPep585DeprecationWarning
+  	from warnings import filterwarnings
+  	filterwarnings(action="ignore", category=BeartypeDecorHintPep585DeprecationWarning)
+  
+  See also: https://beartype.readthedocs.io/en/latest/api_roar/#pep-585-deprecations
+    @beartype
+
+fxp/samplerz_fxp.py:179
+  <workspace>/upstream/fxp-falcon-py/fxp/samplerz_fxp.py:179: BeartypeDecorHintPep585DeprecationWarning: Function samplerz_fxp.berexp_fxp() parameter "randombytes" PEP 484 type hint typing.Callable[[int], bytes] deprecated by PEP 585.
+    @beartype
+
+fxp/samplerz_fxp.py:218
+  <workspace>/upstream/fxp-falcon-py/fxp/samplerz_fxp.py:218: BeartypeDecorHintPep585DeprecationWarning: Function samplerz_fxp.samplerz_fxp() parameter "randombytes" PEP 484 type hint typing.Callable[[int], bytes] deprecated by PEP 585.
+    @beartype
+
+fxp/ffsampling_fxp.py:36
+  <workspace>/upstream/fxp-falcon-py/fxp/ffsampling_fxp.py:36: BeartypeDecorHintPep585DeprecationWarning: Function ffsampling_fxp.ffsampling_fxp() parameter "randombytes" PEP 484 type hint typing.Callable[[int], bytes] deprecated by PEP 585.
+    @beartype
+
+fxp/sign_tweak.py:197
+fxp/sign_tweak.py:197
+  <workspace>/upstream/fxp-falcon-py/fxp/sign_tweak.py:197: BeartypeDecorHintPep585DeprecationWarning: Function sign_tweak.sample_preimage() parameter "randombytes" PEP 484 type hint typing.Callable[[int], bytes] deprecated by PEP 585.
+    @beartype
+
+fxp/sign_tweak.py:262
+  <workspace>/upstream/fxp-falcon-py/fxp/sign_tweak.py:262: BeartypeDecorHintPep585DeprecationWarning: Function sign_tweak.sign() parameter "randombytes" PEP 484 type hint typing.Callable[[int], bytes] deprecated by PEP 585.
+    @beartype
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+59 passed, 7 warnings in 1.83s

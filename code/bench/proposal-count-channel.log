@@ -1,0 +1,7 @@
+Exact scaled Gaussian trial relative acceptance span <= 4.019436694e-14.
+Fixed continuous rate in [0.575745406, 0.575745406].
+Q56 deviation from fixed rate <= 1.656277813e-14.
+Order 256: per-leaf log moment <= 6.366914270e-23; full-cap log2 moment divided by order <= 0.108443428.
+Order 512: per-leaf log moment <= 2.551759366e-22; full-cap log2 moment divided by order <= 0.217312124.
+Counts and accepted draws factor at each valid leaf under independent fresh bytes.
+This is an idealized count observation, without lazy byte-read timing, guards or refills.
