@@ -424,3 +424,7 @@ root and subtree, and states the conditional forgery transfer with its
 reference-game assumptions.
 
 # fxp-falcon-certificate
+
+The [complete ASIACCS review artifact](falcon-strengthening/asiaccs/falcon512-review-artifact.tar.gz) includes the signer and certifier sources, pinned dependencies, proof checkers, and archived measurements. Extract the archive and run `bash reproduce.sh` from the extracted directory. See the [artifact guide](falcon-strengthening/asiaccs/ARTIFACT.md) for the optional compiled checks and longer experiments.
+
+The [revised paper](falcon-strengthening/asiaccs/paper.pdf) and its [Overleaf source archive](falcon-strengthening/asiaccs/asiaccs-overleaf-source.zip) are available alongside the [artifact checksum](falcon-strengthening/asiaccs/falcon512-review-artifact.tar.gz.sha256).
